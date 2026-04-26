@@ -1,0 +1,17 @@
+# Ignore datasets
+data/
+dataset/
+*.zip
+*.csv
+
+# Ignore ML models
+*.h5
+*.pt
+*.pth
+
+# Cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/

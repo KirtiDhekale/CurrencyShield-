@@ -1,0 +1,10 @@
+train: /content/drive/MyDrive/Colab Notebooks/data/train/images
+val: /content/drive/MyDrive/Colab Notebooks/data/val/images
+
+nc: 5
+names: ['gandhi_photo',
+'security_thread',
+'latent_image',
+'ashok_stambh',
+'bleed_lines']
+
